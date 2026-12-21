@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Déclic — Votre Freebox Révolution, côté salon</title>
-<meta name="description" content="Découvrez Déclic pour Freebox Révolution. Films et concerts des trois prochains jours, diaporama et infos du jour. Téléchargez le lanceur Android.">
+<title>Déclic — Le tableau de bord de votre Freebox Révolution</title>
+<meta name="description" content="Météo, trafic à Paris, actualités, concerts en Île-de-France avec réservation par QR code, diaporama et guide TV sur votre Freebox Révolution.">
 <meta name="theme-color" content="#090c09">
 <meta property="og:title" content="Déclic pour Freebox Révolution">
 <meta property="og:image" content="https://jimpqfly.github.io/prisme-orbital-site/declic/accueil.png">
@@ -15,19 +15,48 @@ header{border-bottom:1px solid var(--line)}.hero{isolation:isolate;position:rela
 section{padding:76px 0}h2{font-size:clamp(34px,4vw,56px);line-height:1.12;letter-spacing:-.05em;margin:10px 0 25px}.tabs{display:flex;gap:9px;flex-wrap:wrap;margin:8px 0 32px}button{font:600 15px system-ui;color:#d9dfd4;background:#141914;border:1px solid var(--line);border-radius:30px;padding:10px 17px;cursor:pointer}button:hover{border-color:var(--g)}button[aria-pressed=true]{color:#102000;background:var(--g)}.feature,.how{display:grid;grid-template-columns:60% 35%;gap:5%;align-items:center}.feature img{width:100%;display:block;border-radius:13px;border:1px solid var(--line)}h3{font-size:clamp(24px,2.4vw,34px);line-height:1.2;letter-spacing:-.04em;margin-bottom:15px}.feature small{margin-top:24px}.how{grid-template-columns:40% 55%;align-items:start;border-top:1px solid var(--line)}ol{list-style:none;padding:0;margin:0;counter-reset:step}li{position:relative;padding:0 0 27px 55px;color:var(--soft);counter-increment:step}li:before{content:'0' counter(step);position:absolute;left:0;top:3px;font:700 18px monospace;color:var(--g)}li strong{display:block;color:white;margin-bottom:5px}details{border-top:1px solid var(--line);padding:16px 0;font-size:15px}summary{cursor:pointer;font-weight:650}details p{margin-top:12px}code{overflow-wrap:anywhere;color:var(--g)}footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--soft);font-size:14px;gap:16px}
 @media(max-width:850px){.hero section,.feature,.how{grid-template-columns:1fr;gap:30px}.hero section,section{padding:45px 0}.hero section{gap:44px}.hero p{max-width:48ch}.hero:before{mask-image:linear-gradient(transparent 30%,black)}nav{height:66px}.links{gap:16px;font-size:14px}.links a:last-child{display:none}.tv{border-width:5px}.tv:before,.tv:after{bottom:-21px;height:16px}.tabs{gap:6px;margin-bottom:20px}button{font-size:14px;padding:9px 13px}.btn{margin-top:22px}.feature small{margin-top:15px}.brand{font-size:22px;gap:4px}.brand img{width:30px}footer{flex-wrap:wrap}.how .btn{display:none}.how h2{margin-bottom:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.hero section{padding:clamp(38px,5vw,76px) 0;grid-template-columns:41% 55%}
+h1{font-size:clamp(39px,4.35vw,64px);line-height:1.04;letter-spacing:-.055em}
+.hero p{font-size:clamp(16px,1.31vw,19px);max-width:44ch}
+.hero p+p{margin-top:12px}.hero .btn{margin-top:24px}
+#fonctions{padding:44px 0 64px;border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,46px)}
+.grid h3{font-size:clamp(21px,1.7vw,26px);margin:14px 0 9px}
+.grid p{font-size:16px}.grid svg{width:32px;height:32px;color:var(--g);display:block;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.grid a{display:inline-block;margin-top:13px;font-size:15px;font-weight:650;color:var(--g)}
+.grid a:hover{text-decoration:underline}
+.apps{margin-top:40px;padding-top:38px;border-top:1px solid var(--line)}
+.apps img{display:block;width:100%;border-radius:8px;border:1px solid #394135;aspect-ratio:16/9}
+.apps .pic{display:block;margin:0 0 20px}
+.apps .pic:hover img{border-color:var(--g)}
+#apercu{padding-top:56px}
+@media(max-width:850px){.hero section,.grid{grid-template-columns:1fr}.grid{gap:26px}.grid article:not(:has(img)){padding-left:49px;position:relative}.grid svg{position:absolute;left:0;top:0}.grid h3{margin-top:0}.apps{gap:36px}.hero p{max-width:55ch}#fonctions{padding:34px 0}.hero section{gap:32px}.hero .btn{padding:15px 16px}.kicker{letter-spacing:1px}}
 </style></head>
 <body id="haut">
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg"><symbol id="dl" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
-<header><nav><a class="brand" href="#haut"><img src="icon.svg" alt="">Déclic</a><div class="links"><a href="#apercu">Aperçu</a><a href="#installation">Installation</a><a href="Declic-0.9.3.apk" download>Télécharger ↓</a></div></nav></header>
+<header><nav><a class="brand" href="#haut"><img src="icon.svg" alt="">Déclic</a><div class="links"><a href="#fonctions">Découvrir</a><a href="#installation">Installation</a><a href="Declic-0.9.3.apk" download>Télécharger ↓</a></div></nav></header>
 <main>
 <div class="hero"><section>
 <div><div class="kicker live">Freebox Révolution</div>
-<h1>Déclic<span>.</span></h1>
-<p>Un film ce soir, un concert demain ou vos photos sur grand écran. Lancez Déclic depuis Android et prenez la télécommande.</p>
+<h1>Votre tableau de bord <span>sur la TV</span></h1>
+<p>Dès l’ouverture de Déclic, retrouvez la météo locale, le trafic en région parisienne et les derniers titres de l’actualité sur un seul écran.</p>
+<p>Réservez vos concerts par QR code, lancez un diaporama de vos photos préférées ou trouvez un film sans coupure pub dans le guide TV.</p>
 <a class="btn" href="Declic-0.9.3.apk" download><svg aria-hidden="true"><use href="#dl"/></svg>Télécharger pour Android</a>
 <small>APK · Bêta 0.9.3 · 601 Ko · Android 8 ou plus</small></div>
 <div class="tv"><a href="accueil.png" aria-label="Agrandir l’accueil de Déclic"><img src="accueil.png" alt="Accueil avec météo, trafic en Île-de-France, actualités et accès aux trois applications"></a></div>
 </section></div>
+<section id="fonctions" aria-label="Fonctionnalités de Déclic">
+<div class="grid">
+<article><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="12" r="6"/><path d="M12 1v2M1 12h2M4 4l2 2m12 0 2-2M4 20l2-2M12 28a5 5 0 0 1 0-10 7 7 0 0 1 14 1 4.5 4.5 0 0 1 0 9Z"/></svg><h3>Météo locale</h3><p>Un parapluie ce soir ? Consultez les prévisions du matin, du midi et du soir pour aujourd’hui et demain, dans votre département.</p></article>
+<article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 7l9-4 9 4 8-4v22l-8 4-9-4-9 4zM12 3v22M21 7v22"/></svg><h3>Trafic à Paris et en Île-de-France</h3><p>Suivez les kilomètres de bouchons et les alertes Sytadin. Appuyez sur ↑ puis OK pour afficher la carte Waze et repérer les axes encombrés.</p></article>
+<article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5h22v20q0 3-3 3H5q-3 0-3-3V10h5v15q0 3-2 3M12 10h12M12 16h5v6h-5zM21 16h3m-3 6h3"/></svg><h3>Actualités</h3><p>Les titres du Monde défilent deux par deux en bas de l’écran. Appuyez sur ↓ pour suspendre le défilement, puis sur ← ou → pour lire à votre rythme.</p></article>
+</div>
+<div class="grid apps">
+<article><a class="pic" href="liveradar.png"><img src="liveradar.png" alt="Liste des concerts parisiens et QR code LiveRadar"></a><h3>Concerts en région parisienne</h3><p>Retrouvez les dates et les tarifs indicatifs à Bercy, à l’Olympia et à Paris La Défense Arena. Affichez le QR code sur la TV et scannez-le avec votre téléphone pour réserver sur la billetterie.</p><a href="#apercu" data-show="liveradar">Voir LiveRadar →</a></article>
+<article><a class="pic" href="diaporama.png"><img src="diaporama.png" alt="Sélection du dossier photo sur la Freebox"></a><h3>Vos photos sur grand écran</h3><p>Choisissez un dossier sur le disque de la Freebox et lancez le diaporama en plein écran. Retrouvez vos dossiers favoris et réglez le défilement, l’ordre aléatoire, les fondus et la musique.</p><a href="#apercu" data-show="diaporama">Voir le diaporama →</a></article>
+<article><a class="pic" href="sans-pubs.png"><img src="sans-pubs.png" alt="Guide TV avec le filtre Sans pubs activé"></a><h3>Guide TV sur trois jours</h3><p>Parcourez séparément les films de la TNT, ceux de CANAL+ et les concerts diffusés à la télévision. La touche 8 active le filtre « Sans pubs », selon les habitudes de chaque chaîne.</p><a href="#apercu" data-show="sans-pubs">Voir le filtre Sans pubs →</a></article>
+</div></section>
 <section id="apercu">
 <div class="kicker">Sur votre téléviseur</div><h2>Déclic en images</h2>
 <div class="tabs" role="group" aria-label="Choisir un écran"></div>
@@ -38,7 +67,7 @@ section{padding:76px 0}h2{font-size:clamp(34px,4vw,56px);line-height:1.12;letter
 <div><ol>
 <li><strong>Préparez le Player Révolution</strong>Appuyez sur Free puis ouvrez Réglages → Système → Activer le mode développeur. Validez avec OK et revenez à l’accueil Free.</li>
 <li><strong>Installez <a href="Declic-0.9.3.apk" download style="color:var(--g);text-decoration:underline">Déclic sur Android</a></strong>Ouvrez l’APK sur votre téléphone. Si Android demande une autorisation d’installation, vous pourrez la retirer après installation.</li>
-<li><strong>Ouvrez Déclic sur la TV</strong>Connectez le téléphone au Wi-Fi de la Freebox. Attendez la détection du Player et touchez « Ouvrir sur la TV ». Gardez la session active, puis choisissez une rubrique avec les flèches et OK.</li>
+<li><strong>Ouvrez Déclic sur la TV</strong>Le téléphone sert de lanceur, puis la télécommande prend le relais. Connectez le téléphone au Wi-Fi de la Freebox. Attendez la détection du Player et touchez « Ouvrir sur la TV ». Gardez la session active, puis choisissez une rubrique avec les flèches et OK.</li>
 </ol>
 <details><summary>Le Player reste introuvable ?</summary><p>Sur la TV, ouvrez Réglages → Système → Informations Freebox Player et Server. Saisissez l’adresse IPv4 du Player dans Déclic. Vérifiez que le Wi-Fi invité ou un VPN ne bloque pas la connexion.</p></details>
 <details><summary>Réseau et confidentialité</summary><p>Utilisez un réseau de confiance. Le téléphone héberge un serveur HTTP local temporaire. Aucune redirection de port sur le routeur n’est nécessaire. En fin de session, touchez « Fermer la session ». Vous pouvez alors désactiver le mode développeur.</p><p>Les prévisions, le trafic, les actualités et le guide dépendent de services externes. La localisation automatique repose sur l’IP publique. La carte utilise Waze. Les titres des films sont transmis à Cinemeta pour rechercher les notes IMDb.</p></details>
@@ -59,6 +88,7 @@ const views=[
 const tabs=document.querySelector('.tabs');
 views.forEach(([label,file,title,desc],i)=>{
 const b=document.createElement('button');b.textContent=label;b.setAttribute('aria-pressed',String(!i));tabs.append(b);
+document.querySelectorAll('[data-show="'+file+'"]').forEach(a=>a.addEventListener('click',()=>b.click()));
 b.onclick=()=>{tabs.querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));
 const img=document.querySelector('#shot');img.src=file+'.png';img.alt=label+' — '+title;document.querySelector('#zoom').href=img.src;document.querySelector('#title').textContent=title;document.querySelector('#desc').textContent=desc};
 });
